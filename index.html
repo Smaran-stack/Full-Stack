@@ -5,96 +5,113 @@
   <title>Smaran Dahal — Portfolio</title>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-  <header>
-    <h1>Smaran Dahal</h1>
-    <p>Student • Herald College Kathmandu • <a>smarandahal33@gmail.com</a></p>
-    
-    <hr>
+
+  <!-- Hero Section with Video Background -->
+  <header id="hero">
+    <video autoplay loop muted id="video-background">
+      <source src="https://www.pexels.com/download/video/1943483/" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <nav class="navbar">
+      <span class="logo">Smaran Dahal</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">☰</button>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Smaran Dahal</h1>
+      <p>Student • Herald College Kathmandu • <a href="mailto:smarandahal33@gmail.com">smarandahal33@gmail.com</a></p>
+    </div>
   </header>
 
   <main>
     <section id="about">
       <h2>About</h2>
       <p>
-        Short summary: A motivated student/developer with experience in web technologies,
-        eager to learn and contribute. I am a motivated computer science student with a strong interest in web development and software technologies. I enjoy learning new tools and building simple, functional projects that solve everyday problems. My goal is to improve my skills step by step and eventually work on professional-level applications. 
+        A motivated computer science student with a strong interest in web development and software technologies. I enjoy learning new tools and building simple, functional projects that solve everyday problems.
       </p>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
+      <div id="projects-grid">
+        <article class="project-card">
+          <h3>Project One — Simple Weather App</h3>
+          <p>Weather application using HTML, CSS, JS, PHP, and MySQL. Designed interface and connected backend API.</p>
+          <p>Link: <a href="#">weatherapp.com</a></p>
+        </article>
 
-      <article>
-        <h3>Project One — Simple Weather App</h3>
-        <p>
-A simple weather application that allows users to search for any city and view the current weather details. Built using HTML, CSS, JavaScript, PHP, and MySQL. My role was to design the interface and connect it with a backend API to fetch real-time data.
-        </p>
-        <p>
-          Link: <a>weatherapp.com</a>
-        </p>
-      </article>
-
-      <article>
-        <h3>Project Two — Portfolio Template</h3>
-        <p>
-         A basic portfolio template created using only HTML to showcase personal details, projects, and skills. The main challenge was organizing the content cleanly without using CSS or styling. Through this project, I learned how to structure webpages using semantic HTML.
-        </p>
-        <p>
-          Link: <a>portfolio.com</a>
-        </p>
-      </article>
+        <article class="project-card">
+          <h3>Project Two — Portfolio Template</h3>
+          <p>Basic portfolio template created using semantic HTML. Learned clean structuring without CSS.</p>
+          <p>Link: <a href="#">portfolio.com</a></p>
+        </article>
+                <article class="project-card">
+          <h3>Project three — Game</h3>
+          <p>Game made using 3d models like Unity.</p>
+          <p>Link: <a href="#">portfolio.com</a></p>
+        </article>
+                <article class="project-card">
+          <h3>Project Four — Tic Tac Toe</h3>
+          <p>Tic Tac Toe using basic python knowledge.</p>
+          <p>Link: <a href="#">portfolio.com</a></p>
+        </article>
+      </div>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
       <ul>
-        <li>Languages: HTML, CSS, JavaScript, Python, Java</li>
-        <li>Tools: Git, VS Code, MySQL</li>
-        <li>Concepts: Responsive design, REST APIs, basic backend</li>
+        <li>HTML, CSS, JavaScript, Python, Java</li>
+        <li>Git, VS Code, MySQL</li>
+        <li>Responsive design, REST APIs, basic backend</li>
       </ul>
     </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <ul>
-        <li>
-          <strong>IT Office — Intern</strong> (2024 – 2025)
-          <br>
-         (e.g., "Maintained internal documentation,
-          assisted with troubleshooting, helped deploy a small web tool").
-        </li>
-        <li>
-          <strong>Volunteer / Freelance</strong> — small projects, tutor, etc.
-          <br>
-          
-        </li>
-      </ul>
-    </section>
+    <div class="two-column">
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul>
+      <li><strong>IT Office — Intern</strong> (2024–2025)<br>Maintained documentation, assisted troubleshooting, deployed small web tool.</li>
+      <li><strong>Volunteer / Freelance</strong> — small projects, tutoring, etc.</li>
+    </ul>
+  </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <p>
-        <strong>University Name</strong> — B.Sc. Computer Science (Expected 2027)<br>
-        Relevant coursework: Data Structures, Web Development, Databases.
-      </p>
-    </section>
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>University Name</strong> — B.Sc. Computer Science (Expected 2027)<br>Relevant coursework: Data Structures, Web Development, Databases.</p>
+  </section>
+</div>
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>Email: <a href="smarandahal33@gmail.com">smarandahal33@gmail.com</a></p>
+      <form id="contact-form-id">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <button type="submit">Send</button>
+      </form>
+      <div id="form-message"></div>
       <p>Phone: +977 9746503934</p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/smaran-dahal-a15769380/?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_jobs%3BaJgor3ZYRguAK0HB3IDD0g%3D%3D">Smaran Dahal</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/smaran-dahal-a15769380/">Smaran Dahal</a></p>
       <p>GitHub: <a href="https://github.com/">Smaran Dahal</a></p>
     </section>
-
   </main>
 
   <footer>
     <hr>
-    <p>© <!-- current year --> <span id="year">2025</span> Your Name. All rights reserved.</p>
+    <p>© <span id="year"></span> Smaran Dahal. All rights reserved.</p>
   </footer>
+
+  <script src="index.js"></script>
 </body>
 </html>
